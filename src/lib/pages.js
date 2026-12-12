@@ -52,7 +52,7 @@ export const TOOLS = [
     related: ['cleanup', 'regex', 'json'],
   },
   {
-    key: 'ico', path: '/favicon-generator/', name: '网站图标整包生成', icon: 'image', category: 'image',
+    key: 'ico', path: '/favicon-generator/', name: '网站图标整包生成', icon: 'grid', category: 'image',
     title: '网站图标生成器 · ICO、Apple Touch 与 PWA 图标整包 - SGAO 工具箱',
     tagline: '一张 Logo，备齐网站与主屏幕需要的图标。',
     description: '上传一张 Logo，在线生成 favicon.ico、多尺寸 PNG、Apple Touch、PWA 与 Maskable 图标，以及 Web App Manifest 和 HTML 引用代码。13 个文件打包下载，全程本地处理。',
@@ -63,7 +63,7 @@ export const TOOLS = [
     related: ['svg', 'image', 'qrcode'],
   },
   {
-    key: 'image', path: '/image-compressor/', name: '图片压缩 & 格式转换', icon: 'compress', category: 'image',
+    key: 'image', path: '/image-compressor/', name: '图片压缩 & 格式转换', icon: 'image', category: 'image',
     title: '在线图片压缩与格式转换 · JPG、PNG、WebP - SGAO 工具箱',
     tagline: '让图片轻一点，让网页快一点。',
     description: '免费在线批量压缩图片，智能有损压缩并对照画质，支持 JPG、PNG、WebP、AVIF 输入及 JPG、PNG、WebP 输出。单张最高 20 MB，支持尺寸调整与 ZIP 下载，图片不上传。',
@@ -162,7 +162,7 @@ export const TOOLS = [
     related: ['ocr', 'pdforganizer', 'imagepdf'],
   },
   {
-    key: 'pdforganizer', path: '/pdf-merge-split/', name: 'PDF 合并 & 拆分', icon: 'pdf', category: 'document',
+    key: 'pdforganizer', path: '/pdf-merge-split/', name: 'PDF 合并 & 拆分', icon: 'folder', category: 'document',
     title: 'PDF 合并与拆分 · 在线提取、排序、删除与旋转页面 - SGAO 工具箱',
     tagline: '把需要的页面，整理成刚好的一份。',
     description: '免费在线合并 PDF、按页码范围拆分或提取页面，支持缩略图预览、拖动排序、删除、旋转和 ZIP 下载。最多 10 份普通 PDF、合计 200 页，文件在浏览器本地处理，不上传。',
@@ -206,7 +206,7 @@ export const TOOLS = [
     related: ['crop', 'image', 'ocr'],
   },
   {
-    key:'cleanup',path:'/text-cleaner/',name:'文本清理 & 批量替换',icon:'file',category:'dev',
+    key:'cleanup',path:'/text-cleaner/',name:'文本清理 & 批量替换',icon: 'clean',category:'dev',
     title:'文本清理与批量替换 · 去空白、行去重、OCR 断行整理 - SGAO 工具箱',
     tagline:'留下有用的文字，整理多余的空白。',
     description:'免费在线文本清理与批量替换：去行首尾空白、整理空行、非空行去重、可选合并 OCR 段内断行，按顺序执行多条普通文本替换。支持前后对照、恢复原文、编辑、UTF-8 TXT 导入下载及继续文本对比，内容在浏览器本地处理。',
@@ -218,7 +218,7 @@ export const TOOLS = [
   },
 
   {
-    key:'markdown',path:'/markdown-editor/',name:'Markdown 编辑 & 实时预览',icon:'file',category:'dev',
+    key:'markdown',path:'/markdown-editor/',name:'Markdown 编辑 & 实时预览',icon: 'markdown',category:'dev',
     title:'Markdown 在线编辑器 · 实时预览、目录与 HTML 导出 - SGAO 工具箱',
     tagline:'从一个想法，到一份清楚的文档。',
     description:'免费在线 Markdown 编辑与实时预览，支持表格、任务列表、代码块、快捷排版、字数统计与标题目录。导入 UTF-8 MD / TXT，复制 HTML 片段或下载 Markdown、带样式的独立 HTML；文档在浏览器本地处理，不上传、不自动保存。',
@@ -243,7 +243,7 @@ export const TOOLS = [
   },
 
   {
-    key:'regex',path:'/regex-tester/',name:'正则表达式测试 & 文本提取',icon:'search',category:'dev',
+    key:'regex',path:'/regex-tester/',name:'正则表达式测试 & 文本提取',icon: 'regex',category:'dev',
     title:'正则表达式在线测试 · 匹配高亮、分组提取与替换 - SGAO 工具箱',
     tagline:'从一段文本里，找出你需要的内容。',
     description:'免费在线 JavaScript 正则表达式测试，实时高亮匹配、查看捕获分组与命名分组、批量提取文本、预览替换，导出 TXT、CSV、JSON 并继续表格预览。内置邮箱、网址、日志与日期示例，文本在浏览器本地处理，不上传。',
@@ -255,7 +255,7 @@ export const TOOLS = [
   },
 
   {
-    key: 'pension', path: '/pension-calculator/', name: '退休工资预测计算', icon: 'clock', category: 'life',
+    key: 'pension', path: '/pension-calculator/', name: '退休工资预测计算', icon: 'calculator', category: 'life',
     title: '退休工资预测计算器 · 职工基本养老金估算 - SGAO 工具箱',
     tagline: '用现有缴费记录，估算退休后的首月养老金。',
     description: '在线测算中国大陆企业职工基本养老金。输入缴费年限、计发基数、缴费指数和个人账户余额，预测退休首月金额，查看基础养老金、个人账户养老金和最低缴费年限对照。数据在浏览器本地处理。',

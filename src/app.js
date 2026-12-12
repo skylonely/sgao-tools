@@ -14,11 +14,20 @@ function redirectLegacyHash() {
   return true;
 }
 window.addEventListener('hashchange', redirectLegacyHash);
-const selected = document.querySelector('.tool-nav .nav-item.active');
-if (selected) {
-  const nav = selected.parentElement;
-  if (matchMedia('(max-width: 760px)').matches) nav.scrollLeft = selected.offsetLeft - nav.offsetLeft - (nav.clientWidth - selected.clientWidth) / 2;
-  else nav.scrollTop = selected.offsetTop - nav.offsetTop - (nav.clientHeight - selected.clientHeight) / 2;
+const switcher = document.querySelector('.tool-switcher');
+if (switcher) {
+  document.addEventListener('click', event => {
+    if (!switcher.contains(event.target)) switcher.open = false;
+  });
+  switcher.addEventListener('keydown', event => {
+    if (event.key === 'Escape') {
+      switcher.open = false;
+      switcher.querySelector('summary').focus();
+    }
+  });
+  switcher.addEventListener('focusout', event => {
+    if (event.relatedTarget && !switcher.contains(event.relatedTarget)) switcher.open = false;
+  });
 }
 document.querySelector('.skip-link').addEventListener('click', event => {
   event.preventDefault(); $('main').focus(); $('main').scrollIntoView({ block: 'start' });
@@ -29,7 +38,7 @@ function applyTheme(theme) {
   const dark = theme === 'dark';
   $('theme-toggle').setAttribute('aria-label', `切换到${dark ? '浅' : '深'}色模式`);
   $('theme-toggle').querySelector('use').setAttribute('href', dark ? '#i-sun' : '#i-moon');
-  document.querySelector('meta[name="theme-color"]').content = dark ? '#15171c' : '#f5f3ee';
+  document.querySelector('meta[name="theme-color"]').content = dark ? '#101625' : '#f6f8fc';
 }
 let savedTheme;
 try { savedTheme = localStorage.getItem('sgao.tools.theme'); } catch { /* Optional preference storage. */ }

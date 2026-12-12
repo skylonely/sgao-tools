@@ -31,7 +31,10 @@ test('initial HTML contains only its own tool, with unique SEO metadata and craw
     assert.ok(html.includes(`<link rel="canonical" href="${SITE_URL}${page.path}">`));
     assert.ok(html.includes(`<meta property="og:url" content="${SITE_URL}${page.path}">`));
     assert.ok(html.includes('name="twitter:card" content="summary_large_image"'));
-    assert.equal((html.match(/aria-current="page"/g) || []).length, 2);
+    assert.equal((html.match(/aria-current="page"/g) || []).length, 1);
+    assert.match(html, new RegExp(`<a href="${page.path}"[^>]*aria-current="page"`));
+    const symbols = new Set([...html.matchAll(/<symbol id="([^"]+)"/g)].map(match => match[1]));
+    for (const [, id] of html.matchAll(/<use href="#([^"]+)"/g)) assert.ok(symbols.has(id), `missing icon ${id} in ${page.path}`);
     for (const tool of TOOLS) assert.ok(html.includes(`href="${tool.path}"`));
     const ids = [...html.matchAll(/\bid="([^"]+)"/g)].map(match => match[1]);
     assert.equal(ids.length, new Set(ids).size, `duplicate ID in ${page.path}`);
